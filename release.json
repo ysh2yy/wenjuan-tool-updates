@@ -1,6 +1,6 @@
 {
-  "versionName": "7.1",
-  "versionCode": 61,
-  "apkUrl": "https://aka.doubaocdn.com/s/oTVyHT5iqB",
-  "notes": "打开软件自动检查更新改为优先走公网（GitHub Releases），手机用 5G 或任意 WiFi 都能收到更新弹窗并下载安装；公网连不上时仍会自动查找电脑局域网地址。"
+  "versionName": "7.2",
+  "versionCode": 62,
+  "apkUrl": "https://aka.doubaocdn.com/s/IbV9RqRcrP",
+  "notes": "我的问卷列表里，点按任意问卷卡片直接进入这份问卷的模拟填写实验界面；长按卡片仍可查看问卷内容或删除。"
 }
