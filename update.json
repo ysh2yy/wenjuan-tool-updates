@@ -1,0 +1,6 @@
+{
+  "versionCode": 60,
+  "versionName": "7.0",
+  "apkUrl": "https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v7.0/wenjuan.apk",
+  "notes": "生成提交材料压缩包时，压缩包和里面的总文件夹按队长姓名 学院 班级 学号（队长）命名，例如 杨帅华 土木工程学院 给排水2605班 20264510516（队长）.zip。"
+}
