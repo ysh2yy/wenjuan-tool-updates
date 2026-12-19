@@ -1,6 +1,6 @@
 {
-  "versionName": "7.8",
-  "versionCode": 68,
-  "apkUrl": "https://aka.doubaocdn.com/s/UxDhy3gpAI",
-  "notes": "打开软件时同时查询 GitHub 官方接口和国内加速接口，取版本号最新的那个，弹出更新提示更快更稳；下载优先走 jsDelivr 国内节点，失败自动切换 GitHub 加速镜像和原地址。"
+  "versionName": "7.9",
+  "versionCode": 69,
+  "apkUrl": "https://aka.doubaocdn.com/s/dZ0VxVgurI",
+  "notes": "模拟填写实验的报告成员信息里，每位成员新增一键填入：按「姓名 学院 班级 学号」顺序整行输入或粘贴，会自动拆分填到对应栏位；也支持带姓名：/学院：/班级：/学号：标签或括号备注队长的写法。"
 }
