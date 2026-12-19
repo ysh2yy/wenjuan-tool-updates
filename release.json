@@ -1,6 +1,6 @@
 {
-  "versionName": "7.0",
-  "versionCode": 60,
-  "apkUrl": "https://aka.doubaocdn.com/s/hA8da5FuRB",
-  "notes": "生成提交材料压缩包时，压缩包和里面的总文件夹按队长姓名 学院 班级 学号（队长）命名，例如 杨帅华 土木工程学院 给排水2605班 20264510516（队长）.zip。"
+  "versionName": "7.1",
+  "versionCode": 61,
+  "apkUrl": "https://aka.doubaocdn.com/s/oTVyHT5iqB",
+  "notes": "打开软件自动检查更新改为优先走公网（GitHub Releases），手机用 5G 或任意 WiFi 都能收到更新弹窗并下载安装；公网连不上时仍会自动查找电脑局域网地址。"
 }
