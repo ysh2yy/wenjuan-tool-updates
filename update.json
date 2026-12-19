@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "7.2",
-  "apkUrl": "https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v7.2/wenjuan.apk",
-  "notes": "我的问卷列表里，点按任意问卷卡片直接进入这份问卷的模拟填写实验界面；长按卡片仍可查看问卷内容或删除。"
+  "versionCode": 63,
+  "versionName": "7.3",
+  "apkUrl": "https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v7.3/wenjuan.apk",
+  "notes": "点击立即更新后，弹窗里会显示下载进度条和百分比，能看清下载到哪一步；下载失败可直接点重试。另外去掉了模拟填写实验页面顶部的黄色说明框。 "
 }
