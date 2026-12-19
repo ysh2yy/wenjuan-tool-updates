@@ -1,6 +1,6 @@
 {
-  "versionName": "7.5",
-  "versionCode": 65,
-  "apkUrl": "https://aka.doubaocdn.com/s/RgSahlpZda",
-  "notes": "检查更新改用国内访问更快的 jsDelivr 国内节点，打开软件后更快弹出更新提示；点立即更新优先从该节点下载，下载失败会自动回退到 GitHub 加速镜像和原地址。"
+  "versionName": "7.6",
+  "versionCode": 66,
+  "apkUrl": "https://aka.doubaocdn.com/s/Y8X3RLJXfy",
+  "notes": "更新检查改用国内可直连的加速接口，速度快且不会再被缓存卡住；下载优先走 jsDelivr 国内节点，失败时自动切换加速镜像和 GitHub 原地址。"
 }
