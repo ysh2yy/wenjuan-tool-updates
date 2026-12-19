@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "7.4",
-  "apkUrl": "https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v7.4/wenjuan.apk",
-  "notes": "检查更新和下载安装包改用国内访问更快的 jsDelivr 加速源，打开软件后能更快弹出更新提示，下载也更快；加速源连不上时自动回退到 GitHub 原地址和原有加速镜像。"
+  "versionCode": 65,
+  "versionName": "7.5",
+  "apkUrl": "https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v7.5/wenjuan.apk",
+  "notes": "检查更新改用国内访问更快的 jsDelivr 国内节点，打开软件后更快弹出更新提示；点立即更新优先从该节点下载，下载失败会自动回退到 GitHub 加速镜像和原地址。"
 }
