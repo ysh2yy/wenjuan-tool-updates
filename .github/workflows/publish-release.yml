@@ -28,18 +28,22 @@ jobs:
           APK_URL=$(node -p "String(require('./release.json').apkUrl)")
           NOTES=$(node -p "String(require('./release.json').notes || '')")
           echo "Publishing v${VERSION} (${CODE})"
-          curl -fL --retry 4 --retry-delay 2 -o wenjuan.apk "${APK_URL}"
+          curl -fL --retry 6 --retry-all-errors --retry-delay 3 -o wenjuan.apk "${APK_URL}"
           ls -l wenjuan.apk
           sha256sum wenjuan.apk
           gh release delete "v${VERSION}" --yes >/dev/null 2>&1 || true
           gh release create "v${VERSION}" wenjuan.apk --title "v${VERSION} (${CODE})" --notes "${NOTES}" --latest
 
-      - name: Update update.json
+      - name: Update update.json and repo APK
         run: |
           set -e
+          VERSION=$(node -p "String(require('./release.json').versionName)")
           node -e "const fs=require('fs');const c=require('./release.json');fs.writeFileSync('update.json',JSON.stringify({versionCode:Number(c.versionCode),versionName:String(c.versionName),apkUrl:'https://github.com/ysh2yy/wenjuan-tool-updates/releases/download/v'+String(c.versionName)+'/wenjuan.apk',notes:String(c.notes||'')},null,2)+'\n');"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add update.json
+          git add update.json wenjuan.apk
           git commit -m "Update update.json for v${VERSION}" || true
           git push
+          sleep 4
+          curl -s "https://purge.jsdelivr.net/gh/ysh2yy/wenjuan-tool-updates@main/update.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/ysh2yy/wenjuan-tool-updates@main/wenjuan.apk" || true
